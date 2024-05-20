@@ -1,4 +1,4 @@
-### Following are the steps to contribute:
+### Using Command line:
 
 1. **Fork the repo:**
    Click on the "Fork" button on the repository's GitHub page to create a copy of the repository in your GitHub account.
